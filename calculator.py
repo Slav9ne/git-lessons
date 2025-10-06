@@ -21,3 +21,6 @@ if __name__ == "__main__":
     print(f"4 * 3 = {multiply(4, 3)}")
     print(f"10 / 2 = {divide(10, 2)}")
     print(f"5 / 0 = {divide(5, 0)}")
+def multiply(a, b):
+    print(f"Умножаем {a} на {b}")
+    return a * b
